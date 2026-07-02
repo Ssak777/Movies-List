@@ -1,0 +1,34 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <title>{% block title %} Movie App {% endblock %} </title>
+</head>
+<body id="a5">
+    <hr id="a14">
+    <nav id="a12">
+        <ul id="a15">
+            <li><a id="a13" href="{% url 'home' %}">Home</a></li>
+        </ul>
+        <ul id="a15">
+            <li><a id="a13" href="{% url 'add_movie' %}">Add Movies</a></li>
+        </ul>
+    </nav>
+    <hr id="a14">
+    <h1 id="a3">|| Movies || BY IMBD</h1>
+    <p id="a4">:: Management of Movies and Shows:: </p>
+    <hr>
+    {% block content %}
+
+
+
+
+    {% endblock %}
+
+<hr id="k1">
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block title %}Movies List{% endblock %}
+{% block content %}
+<h1 id="a1">Movies List:</h1>
+    {% if movies %}
+    <div class="b2">
+        {% for movie in movies %}
+        <div class="b3">
+            <div>
+                <h4>{{ movie.moviename }}</h4>
+                <h4>{{ movie.genre }}</h4>
+                <h4 id="a7">{{ movie.rating }}</h4>
+                <h4 >{{movie.watched}}</h4>
+                <h4 id="a6">{{movie.description}}</h4>
+                <button class="b11"><a id="a11" href="{% url 'update_movie' movie.id %}">Update</a></button>
+                <button class="b11"><a id="a11" href="{% url 'delete_movie' movie.id %}">Delete</a></button>
+                <img class="b1" src="{{movie.photo.url}}">
+                
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+{% else %}
+<p>No movies are available</p>
+{% endif %}
+{% endblock %}

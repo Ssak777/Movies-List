@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block title %}Movies Data{% endblock %}
+{% block content %}
+
+<form  method="post" enctype="multipart/form-data" class="b4">
+{% csrf_token %}
+<div id="a8">
+<div class="b6">
+    <label id="a9"> Movie Name:</label>
+    <input class="b7" type="text" name="moviename" placeholder="Enter the movie name" required>
+</div>
+<div class="b6">
+    <label id="a9"> Genre:</label>
+    <input class="b7" type="text" name="genre" placeholder="Enter the genre" required>
+</div>
+<div class="b6">
+    <label id="a9"> Rating:</label>
+    <input class="b7" type="text" name="rating" placeholder="Rate the movie" required>
+</div>
+<div class="b6">
+    <label id="a9"> Watched:</label>
+    <input class="b7" type="text" name="watched" placeholder="Watched or Not Watched" required>
+</div>
+<div class="b6">
+    <label id="a9"> Description:</label>
+    <input class="b7" type="text" name="description" placeholder="Enter the description" required>
+</div>
+<div class="b6">
+    <label id="a9"> Photo:</label>
+    <input class="b8" type="file" name="photo"  accept="image/*">
+</div>
+</div>
+<button type="submit" class="b5">Submit New Movie</button>
+</form>
+<hr>
+<p id="a10">"Add your favorite movies and create your own personal list. Pick the films that have inspired, entertained, or stayed with you over the years. There are no right or wrong choices—just a collection of movies that reflect your unique taste and personality."</p>
+{% endblock %}

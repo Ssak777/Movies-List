@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+{% block title %}Update Movie Data{% endblock %}
+{% block content %}
+<form method="POST" enctype="multipart/form-data">
+{% csrf_token %}
+<h1>Update Moive Data :</h1>
+<div id="a8">
+    <div class="b6">
+        <label id="a9">Movie Name:</label>
+        <input class="b7" type="text" name="moviename" value="{{ movie.moviename }}"required>
+    </div>
+    <div class="b6">
+        <label id="a9">Genre:</label>
+        <input class="b7" type="text" name="genre" value="{{movie.genre}}" required>
+    </div>
+    <div class="b6">
+        <label id="a9">Rating:</label>
+        <input class="b7" type="text" name="rating" value="{{movie.rating}}" required>
+    </div>
+    <div class="b6">
+        <label id="a9">Watched:</label>
+        <input class="b7" type="text" name="watched" value="{{movie.watched}}" required>
+    </div>
+    <div class="b6">
+        <label id="a9">Description:</label>
+        <input class="b7" type="text" name="description" value="{{movie.description}}" required>
+    </div>
+    <div class="b6">
+        <label id="a9">Photo:</label>
+        <input class="b8" type="file" name="photo" value="{{movie.photo}}" required>
+    </div>
+    </div>
+    <button type="submit" class="b5">Update Movie</button>
+    </form>
+    {% endblock %}

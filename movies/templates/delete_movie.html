@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block title %}Delete Moive Data{% endblock %}
+{% block content %}
+<h1>Delete Movie Data :</h1>
+<p id="a10">Are you sure you want to delete the data of:<b>{{movie.moviename}}</b></p>
+<form method="POST">
+{% csrf_token %}
+<button class="b5" type="submit">Delete Movie</button>
+<button class="b5"><a id="a11" href="{% url 'home' %}">Cancel</a></button>
+</form>
+{% endblock %}
